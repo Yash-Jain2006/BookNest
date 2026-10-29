@@ -1,6 +1,6 @@
 # 📚 BookNest — Institutional Library Discovery & Reservation Platform
 
-> A modern, responsive web application for real-time physical book discovery, race-condition-free reservations, and automated FIFO waitlist queues — built in **pure JavaScript (React.js + Node.js/Express)** and designed to run on a **100% free-tier stack with Supabase**.
+> A modern, responsive web application for real-time physical book discovery, race-condition-free reservations, and automated FIFO waitlist queues — built in **pure JavaScript (React.js + Node.js/Express)** and designed to run  with Supabase**.
 
 ---
 
@@ -40,10 +40,9 @@
 
 - **Frontend:** React.js 18 (Vite + JavaScript / JSX + Tailwind CSS + Lucide Icons)
 - **Backend API:** Node.js + Express (JavaScript ES Modules)
-- **Database & Realtime:** Supabase (Free Tier PostgreSQL + Realtime CDC)
+- **Database & Realtime:** Supabase (PostgreSQL + Realtime CDC)
 - **Concurrency & Locking:** PostgreSQL Atomic Stored Procedure (`place_reservation_atomic`)
 - **Background Worker:** In-process `node-cron` running 5-minute sweeps for expired reservations and waitlist offers
-- **Cost:** **$0 (100% Free Tier)**
 
 ---
 
@@ -68,7 +67,7 @@ npm run dev
 
 ---
 
-## ⚡ Connecting to Live Supabase (Free Tier)
+## ⚡ Connecting to Live Supabase
 
 When you are ready to connect to your live Supabase project:
 
