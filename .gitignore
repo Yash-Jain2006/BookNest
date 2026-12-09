@@ -45,3 +45,9 @@ Thumbs.db
 # Assistant & Agent internal workspace metadata
 .agent/
 .gemini/
+
+# Cloudflare Wrangler local state & secrets
+.wrangler/
+*/.wrangler/
+.dev.vars
+*/.dev.vars

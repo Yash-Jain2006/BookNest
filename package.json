@@ -3,10 +3,12 @@
   "version": "1.0.0",
   "description": "BookNest - Institutional Library Discovery and Reservation System",
   "scripts": {
-    "dev:server": "cd server && npm run dev",
-    "dev:client": "cd client && npm run dev",
-    "start": "cd server && npm start",
-    "build": "cd client && npm run build",
-    "build:client": "cd client && npm run build"
+    "dev:worker": "npm --prefix worker run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "build:client": "npm --prefix client run build",
+    "deploy": "npm --prefix client run build && npm --prefix worker run deploy",
+    "db:migrate:local": "npm --prefix worker run db:migrate:local",
+    "db:migrate:remote": "npm --prefix worker run db:migrate:remote"
   }
 }
